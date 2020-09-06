@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/MedConnect/wiki/Home
-[techdocs]: https://github.com/MedConnect/wiki/Technical-documentation
-[usermanual]: https://github.com/MedConnect/wiki/User-manual
+[home]: https://github.com/MedConnect/wiki/
+[techdocs]: https://github.com/MedConnect/wiki/Tech-Stack
+[usermanual]: https://github.com/MedConnect/wiki/User-Interface
